@@ -8,3 +8,4 @@
     conda activate airlinesfare_env
     pip install -r requirements.txt
 
+"# airline-fare-prediction" 
